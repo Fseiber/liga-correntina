@@ -48,3 +48,4 @@ src/
 - Vitest + Testing Library. Se busca por rol/label (`getByRole`), no por clase CSS.
 - E2E con Playwright en `e2e/`.
 - Comandos: `npm test`, `npm run e2e`.
+- Las pruebas del marcador verifican qué cantidad de goles corresponde a cada equipo.
