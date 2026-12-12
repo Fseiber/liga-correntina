@@ -47,3 +47,4 @@ e2e/            servidor levantado de verdad
 
 - Vitest + supertest contra `app`, sin abrir puerto.
 - Comandos: `npm test`, `npm run e2e`.
+- Las pruebas de errores HTTP verifican el código de estado y el campo `error` de la respuesta JSON.
