@@ -4,6 +4,12 @@ Práctica corta de **SDD + harness** para el Bootcamp Devlights. Los resultados 
 
 Equipos: Camba Cuá FC, Deportivo Mandiyú, Boca Unidos, Alvear, Curupay, Sportivo, River Plate y Boca Juniors.
 
+## Entrega del TP
+
+- [Node](node/README.md): carga de resultados y consulta de partidos por equipo.
+- [React](react/README.md): tarjetas con ganador, empate o partido pendiente.
+- [Informe de revisión](revision.md): hallazgos, correcciones y resultados de las pruebas.
+
 ## Antes de la clase
 
 Necesitás Git, Claude Code y las herramientas **de tu módulo**.
@@ -49,7 +55,7 @@ Reiniciá Claude Code después de `rtk init -g`. Si `rtk gain` no existe, instal
 | `dotnet/` | [Los mismos 2 endpoints](dotnet/README.md) |
 | `datos/` | [Tabla de posiciones](datos/README.md) |
 
-Si te sobra tiempo, pedí: `usá el agente revisor sobre mi tarea`.
+La revisión es obligatoria para el TP: pedí `usá el agente revisor sobre mi tarea`. Los informes de Node y React están en [revision.md](revision.md).
 
 ## Qué es el harness acá
 
