@@ -10,3 +10,10 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de partido (implementada)
+
+Debajo de los equipos se muestra cada partido en una tarjeta (`TarjetaPartido`) con la fecha, los nombres y los goles.
+El ganador aparece en negrita con "Ganó". Un empate dice "Empate" y un partido sin marcador, "Pendiente".
+Probar: `npm test` (CA-1 a CA-4), `npm run e2e` (HU-1) o `npm run dev` para verlo a mano.
+Spec: `specs/tarjeta-partido/`.
